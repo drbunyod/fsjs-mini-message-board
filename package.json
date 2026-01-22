@@ -1,0 +1,25 @@
+{
+  "name": "fsjs-mini-message-board",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/drbunyod/fsjs-mini-message-board#readme",
+  "bugs": {
+    "url": "https://github.com/drbunyod/fsjs-mini-message-board/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/drbunyod/fsjs-mini-message-board.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node --env-file=.env app.js",
+    "watch": "node --env-file=.env --watch app.js"
+  },
+  "dependencies": {
+    "ejs": "^4.0.1",
+    "express": "^5.2.1"
+  }
+}

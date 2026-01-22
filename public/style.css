@@ -1,0 +1,29 @@
+a, button, label {
+    display: block;
+    margin: 10px 0;
+}
+
+.message {
+    margin: 5px;
+    border: 1px solid #999999;
+}
+
+.message:hover {
+    border-color: #333333;
+}
+
+.message-link {
+    display: grid;
+    gap: 3px;
+    color: #000000;
+    text-decoration: none;
+}
+
+.message-user {
+    font-weight: bold;
+}
+
+.message-date {
+    color: #333333;
+    font-size: 0.8em;
+}

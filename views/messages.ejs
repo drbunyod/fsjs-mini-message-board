@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html>
+  <%- include('./partials/head'); %>
+  <body>
+    <h1><%= message.user %></h1>
+    <p><%= message.text %></p>
+    <p class="message-date"><%= message.added.toLocaleDateString('en-US', { month: 'short', day: 'numeric', hour12: false, hour: 'numeric', minute: 'numeric' }) %></p>
+
+    <a href="/">Go back</a>
+  </body>
+</html>

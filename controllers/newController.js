@@ -1,11 +1,11 @@
-const messages = require('../db');
+const db = require('../db/queries');
 
 const get = (req, res) => {
     res.render('new', { title: 'New'});
 }
 
-const createMessage = (req, res) => {
-    messages.push({ text: req.body.text, user: req.body.user, added: new Date() });
+const createMessage = async (req, res) => {
+    await db.insertMessage(req.body.user, req.body.text)
     res.redirect('/');
 }
 

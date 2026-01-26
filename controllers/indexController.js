@@ -1,6 +1,7 @@
-const messages = require('../db');
+const db = require('../db/queries');
 
-const get = (req, res) => {
+const get = async (req, res) => {
+    const messages = await db.selectMessages();
     res.render('index', { title: 'Home', messages});
 }
 

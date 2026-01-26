@@ -1,11 +1,12 @@
-const messages = require('../db');
+const db = require('../db/queries');
 
 const get = (req, res) => {
     res.redirect('/');
 }
 
-const getMessage = (req, res) => {
-    res.render('messages', { title: 'Message', message: messages[req.params.id] });
+const getMessage = async (req, res) => {
+    const message = await db.selectMessageById(req.params.id);
+    res.render('messages', { title: 'Message', message });
 }
 
 module.exports = {

@@ -15,11 +15,13 @@
   "type": "commonjs",
   "main": "index.js",
   "scripts": {
-    "start": "node --env-file=.env app.js",
-    "watch": "node --env-file=.env --watch app.js"
+    "start": "node --env-file-if-exists=.env app.js",
+    "watch": "node --env-file-if-exists=.env --watch app.js",
+    "seed": "node --env-file-if-exists=.env db/populate.js"
   },
   "dependencies": {
     "ejs": "^4.0.1",
-    "express": "^5.2.1"
+    "express": "^5.2.1",
+    "pg": "^8.17.2"
   }
 }

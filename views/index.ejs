@@ -4,11 +4,11 @@
   <body>
     <h1>All Messages</h1>
     
-  <% messages.forEach((message, i) => { %>
+  <% messages.forEach(message => { %>
     <div class="message">
-      <a class="message-link" href="/messages/<%= i %>">
-        <span class="message-user"><%= message.user %></span>
-        <span class="message-text"><%= message.text %></span>
+      <a class="message-link" href="/messages/<%= message.id %>">
+        <span class="message-user"><%= message.author %></span>
+        <span class="message-text"><%= message.message %></span>
         <span class="message-date"><%= message.added.toLocaleDateString('en-US', { month: 'short', day: 'numeric', hour12: false, hour: 'numeric', minute: 'numeric' }) %></span>
       </a>
       </div>
